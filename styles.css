@@ -115,3 +115,7 @@ html[lang="ko"] .section-title h2,html[lang="ko"] .section-heading h2,html[lang=
 @media(max-width:600px){.case-study{padding:22px}.case-study h3{margin-top:16px}.case-points{font-size:.9rem}}
 
 .activity-details{margin-top:28px;border:1px solid var(--line);border-radius:18px;padding:18px 24px}.activity-details summary{cursor:pointer;font-weight:600}.timeline-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}.timeline-semester{border-top:1px solid var(--line);padding-top:12px}.timeline-semester h4{margin:0 0 10px}.timeline-semester ul{font-size:.9rem;color:var(--muted);margin:0;padding-left:18px}.timeline-semester li+li{margin-top:6px}@media(max-width:600px){.timeline-grid{grid-template-columns:1fr}.activity-details{padding:16px}}
+
+/* Keep ornamental hero orbits from causing horizontal scrolling. */
+html,body{overflow-x:clip}
+@supports not (overflow-x:clip){html,body{overflow-x:hidden}}
