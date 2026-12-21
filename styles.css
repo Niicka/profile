@@ -82,3 +82,12 @@ button{font:inherit}
   .experience{grid-template-columns:65px 1fr}.exp-index{display:none}.exp-top{display:block}.exp-top span{display:block;margin-top:5px}.project-featured{padding:27px}.project-body h3{font-size:3rem}.hero-stats div{padding:18px 14px}.hero-stats span{font-size:.72rem}.skill-row{grid-template-columns:1fr;gap:8px}.footer{height:auto;padding:28px 0;gap:12px;flex-direction:column;align-items:flex-start}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Bilingual portfolio */
+.language-switch{border:1px solid var(--line);border-radius:999px;padding:9px 15px;color:var(--text);font-size:.88rem;white-space:nowrap}.language-switch:hover{background:var(--surface2)}
+html[lang="ko"] body{font-family:"DM Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;word-break:keep-all}
+html[lang="ko"] .hero h1{font-size:clamp(3.2rem,5.8vw,5.8rem);line-height:1.12;letter-spacing:-.06em}
+html[lang="ko"] .section-title h2,html[lang="ko"] .section-heading h2,html[lang="ko"] .contact-inner h2{line-height:1.15;font-size:clamp(2.4rem,4.5vw,4.5rem)}
+.project-featured .project-body a{color:var(--accent2);text-decoration:underline;text-underline-offset:3px}.project-featured .project-body{align-items:center}.experience{grid-template-columns:100px 1fr}
+@media(max-width:900px){.nav{gap:15px}.language-switch{margin-left:auto}}
+@media(max-width:600px){html[lang="ko"] .hero h1{font-size:clamp(2.6rem,9vw,3.6rem)}.experience{grid-template-columns:65px 1fr}}
