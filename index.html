@@ -74,7 +74,7 @@
       <div class="hero-stats reveal">
         <div><strong>10th–11th</strong><span>UMC Campus President</span></div>
         <div><strong>8+</strong><span>Projects & Activities</span></div>
-        <div><strong>2</strong><span>Competition Awards</span></div>
+        <div><strong>3</strong><span>Competition Awards</span></div>
         <div><strong>3 yrs</strong><span>Community Experience</span></div>
       </div>
     </section>
@@ -160,6 +160,7 @@
           
         </article>
       </div>
+      <details class="activity-details reveal"><summary>View full activity timeline by semester</summary><div class="timeline-grid"><div class="timeline-semester"><h4>2026-2</h4><ul><li>Dundeuni capstone · PM, design, backend, AWS infrastructure</li><li>UMC 11th KAU Campus President and Branch Leader</li><li>STM32F411 embedded education content production</li><li>KAUPC Algorithm Competition · Encouragement Award</li></ul></div><div class="timeline-semester"><h4>2026-1</h4><ul><li>HomeFit · Backend</li><li>UMC 10th Campus President and Branch Leader / Node.js Part Leader</li><li>Kotlin OOP Teaching Assistant</li><li>Coding test and algorithms study club</li><li>KAU Software Student Council Log</li></ul></div><div class="timeline-semester"><h4>2025-2</h4><ul><li>LogTalk · Android, backend, design</li><li>SYM:心터 · UMC 9th Backend</li><li>UMC 9th Spring Boot completion</li><li>Seojeong High School Pygame workshop</li></ul></div><div class="timeline-semester"><h4>2025-1</h4><ul><li>MoneySenny · Adventure Design, 2nd Place</li><li>LOOPy · UMC 8th Backend</li><li>KOALA 18th Python algorithms study</li><li>UMC 8th Node.js completion</li><li>KAU Software Student Council Node</li></ul></div><div class="timeline-semester"><h4>2024-2</h4><ul><li>Woorirang Agirang · LikeLion Hackathon, design/frontend</li><li>Assignment submission LMS · Frontend/backend</li><li>Seojeong High School Pygame workshop</li><li>LikeLion 12th completion</li></ul></div><div class="timeline-semester"><h4>2024-1</h4><ul><li>Connect-Club · ICT Startup Competition Grand Prize</li><li>LikeLion Ideathon · PM</li><li>KAU Software Student Council OS</li></ul></div></div></details>
     </section>
 
     <section id="work" class="section work-section">
@@ -171,72 +172,70 @@
         </div>
 
         <div class="projects">
-<article class="project project-featured reveal">
-  <div class="project-top"><span class="project-type">2026 · PM / DESIGN / BACKEND / INFRA</span></div>
-  <div class="project-body"><div>
-    <h3>Dundeuni</h3><p>An Android AI-powered digital safety service that assesses risks in screens, images, messages, and phone numbers.</p>
-    <ul><li>Led a six-person capstone team; coordinated product scope, UI/UX, sprint planning and QA.</li><li>Built email/password authentication, JWT access tokens, rotating refresh tokens and database-backed sessions.</li><li>Migrated Railway to AWS: private EC2, CloudFront VPC Origin, S3 and Docker Compose; configured GitHub Actions CI/CD.</li><li>Coordinated Gemini OCR and A.X text-risk inference, C21 generated-image detection, and TruFor/F203 manipulation analysis; supported model serving and integration rather than model training.</li><li>Adapted text inference to CPU to manage demo costs and configured scheduled resource cleanup.</li></ul>
-    <p><a href="https://github.com/Dundeuni/Dundeuni-BE">Backend repository ↗</a> · <a href="https://github.com/Dundeuni/Dundeuni-BE/pull/39">Auth PR ↗</a> · <a href="https://github.com/Dundeuni/Dundeuni-BE/pull/51">Deployment PR ↗</a></p>
-  </div><div class="tech-cloud"><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span><span>AWS</span><span>Docker</span><span>GitHub Actions</span></div></div>
-</article>
-          <article class="project project-featured reveal">
-            <div class="project-top">
-              
-              <span class="project-type">BACKEND · HOUSING TECH</span>
-            </div>
-            <div class="project-body">
-              <div>
-                <h3>HomeFit</h3>
-                <p>A housing eligibility analysis platform that compares user conditions with public housing requirements and explains financial fit.</p>
-                <ul>
-                  <li>Eligibility analysis domain and API design</li>
-                  <li>Database modeling and Swagger documentation</li>
-                  <li>Backend collaboration and architecture planning</li>
-                </ul>
-              </div>
-              <div class="tech-cloud">
-                <span>NestJS</span><span>Prisma</span><span>PostgreSQL</span><span>Swagger</span><span>AWS</span>
-              </div>
-            </div>
-          </article>
-
+          <div class="project-grid case-grid">
+<article class="project case-study reveal case-primary">
+      <div class="project-top"><span class="project-type">2026 · CAPSTONE · PM / DESIGN / BACKEND / INFRA</span></div>
+      <h3>Dundeuni</h3>
+      <p class="case-summary">An Android digital-safety service that checks screens, images, messages and phone numbers for potential threats.</p>
+      <h4>Key contributions & experience</h4>
+      <ul class="case-points"><li>Led a six-person team: ~140 survey responses, six interviews, feature prioritization, UI/UX, sprint planning and QA.</li><li>Implemented email/password signup and login, JWT access tokens, rotating refresh tokens, hashed refresh tokens and database-backed sessions.</li><li>Migrated Railway to AWS: private EC2, Ubuntu, Docker Compose, CloudFront VPC Origin, S3/IAM and GitHub Actions deployment.</li><li>Coordinated Gemini OCR → A.X text-risk inference and C21 / TruFor / F203 image detection; supported model integration and serving, not model training.</li><li>Moved text inference to CPU for demo costs, scheduled resource cleanup, and resolved inconsistent inspection history results. Auth PR: 96 tests passed.</li></ul>
+      <div class="tags"><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span><span>AWS</span><span>Docker</span><span>GitHub Actions</span><span>Gemini API</span><span>A.X</span></div>
+      <div class="case-links"><a href="https://github.com/Dundeuni/Dundeuni-BE" target="_blank" rel="noopener noreferrer">Backend repository ↗</a><a href="https://github.com/Dundeuni/Dundeuni-BE/pull/39" target="_blank" rel="noopener noreferrer">Auth PR ↗</a><a href="https://github.com/Dundeuni/Dundeuni-BE/pull/51" target="_blank" rel="noopener noreferrer">Deployment PR ↗</a><a href="https://www.notion.so/4235ad45d9be800a873afe5db3e4bbff" target="_blank" rel="noopener noreferrer">Project notes ↗</a></div>
+    </article>
+<article class="project case-study reveal case-primary">
+      <div class="project-top"><span class="project-type">2026 · UMC 10TH · BACKEND</span></div>
+      <h3>HomeFit</h3>
+      <p class="case-summary">A housing-finance decision service connecting youth rental housing notices with users’ financial circumstances and eligibility.</p>
+      <h4>Key contributions & experience</h4>
+      <ul class="case-points"><li>Designed and implemented the eligibility analysis domain: compared income, assets, cash, homeownership and notice requirements.</li><li>Calculated deposit shortfalls and rent-to-income ratios; implemented five APIs for analysis, details, condition checks, financial summaries and history.</li><li>Saved input snapshots for reproducible past analyses and enforced ownership checks to prevent access to another user’s records.</li><li>Distinguished missing rent data from actual zero rent; returned NEED_CHECK for uncertain conditions and prioritized NOT_ELIGIBLE for failed mandatory rules. All 16 eligibility tests passed.</li></ul>
+      <div class="tags"><span>NestJS</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span><span>Swagger</span><span>Jest</span><span>JWT</span></div>
+      <div class="case-links"><a href="https://github.com/umc-homefit/backend" target="_blank" rel="noopener noreferrer">Backend repository ↗</a><a href="https://www.notion.so/3c85ad45d9be808da4c4fdad22cf372c" target="_blank" rel="noopener noreferrer">Project notes ↗</a></div>
+    </article>
+<article class="project case-study reveal">
+      <div class="project-top"><span class="project-type">2025.12–2026.01 · UMC 9TH · BACKEND LEAD</span></div>
+      <h3>SYM:心터</h3>
+      <p class="case-summary">A digital mental wellness platform combining PHQ-9/GAD-7 screening, AI reports, personalized conversations and daily missions.</p>
+      <h4>Key contributions & experience</h4>
+      <ul class="case-points"><li>Backend lead in a four-person backend team; designed the MY Symteo domain for personalized settings and history management.</li><li>Implemented user-specific management APIs with Spring Boot, Java and JPA; used QueryDSL for review filtering and consolidated home data retrieval.</li><li>Collaborated on a service stack using Spring Security/JWT, Redis, Flyway and OpenAI GPT-4o via Spring AI (team stack).</li><li>Supported API documentation and backend collaboration using Swagger.</li></ul>
+      <div class="tags"><span>Spring Boot</span><span>Java 17</span><span>JPA</span><span>QueryDSL</span><span>MySQL</span><span>Redis</span><span>Spring AI</span><span>Swagger</span></div>
+      <div class="case-links"><a href="https://github.com/Organization-Symteo/Symteo-BE" target="_blank" rel="noopener noreferrer">Backend repository ↗</a><a href="https://www.notion.so/3115ad45d9be8050bfefe91c53d0e40d" target="_blank" rel="noopener noreferrer">Project notes ↗</a></div>
+    </article>
+<article class="project case-study reveal">
+      <div class="project-top"><span class="project-type">2025 · ANDROID / BACKEND / DESIGN · APPLIED AI</span></div>
+      <h3>LogTalk</h3>
+      <p class="case-summary">An Android AI conversation journal designed to help users reflect on past conversations and emotional changes.</p>
+      <h4>Key contributions & experience</h4>
+      <ul class="case-points"><li>Contributed to UI/UX design and Android app development with Kotlin, Jetpack Compose, Hilt and Room.</li><li>Integrated Whisper speech-to-text and GPT-4o chat to support natural voice and text interactions.</li><li>Designed local conversation storage, session summaries, keyword searching and embedding-based retrieval of similar past conversations (RAG).</li><li>Planned customizable AI personas, conversation history deletion and recent-state summaries; used reactive UI updates.</li></ul>
+      <div class="tags"><span>Kotlin</span><span>Android</span><span>Jetpack Compose</span><span>Hilt</span><span>Room</span><span>Whisper</span><span>GPT-4o</span><span>RAG</span></div>
+      <div class="case-links"><a href="https://github.com/hotchillbread/logtalk" target="_blank" rel="noopener noreferrer">Repository ↗</a><a href="https://www.youtube.com/shorts/9zx5Ly7Zwq0" target="_blank" rel="noopener noreferrer">Demo video ↗</a><a href="https://www.notion.so/2a15ad45d9be800cbd13c2605f873c97" target="_blank" rel="noopener noreferrer">Project notes ↗</a></div>
+    </article>
+<article class="project case-study reveal">
+      <div class="project-top"><span class="project-type">2025 · UMC 8TH · BACKEND</span></div>
+      <h3>LOOPy</h3>
+      <p class="case-summary">A digital stamp and customer-loyalty service for local cafés, connecting customers’ rewards with owners’ promotions.</p>
+      <h4>Key contributions & experience</h4>
+      <ul class="case-points"><li>Owned the review, coupon and notification domains as part of a team developing roughly 84 customer/owner APIs.</li><li>Implemented review image uploads using AWS S3 and stored image URLs.</li><li>Built coupon issuance, expiration, lookup and use flows with conditional eligibility and state management.</li><li>Implemented read-status updates and type-specific notification detail responses; worked within the team’s Express/Prisma architecture.</li></ul>
+      <div class="tags"><span>Node.js</span><span>Express</span><span>JavaScript</span><span>Prisma</span><span>MySQL</span><span>AWS S3</span><span>Swagger</span></div>
+      <div class="case-links"><a href="https://github.com/Organization-LOOPy/LOOPy-BE" target="_blank" rel="noopener noreferrer">Backend repository ↗</a><a href="https://www.notion.so/25c5ad45d9be80b89ed4f432b2781a7e" target="_blank" rel="noopener noreferrer">Project notes ↗</a></div>
+    </article>
+<article class="project case-study reveal">
+      <div class="project-top"><span class="project-type">2025 · ADVENTURE DESIGN · PM / DESIGN</span></div>
+      <h3>MoneySenny</h3>
+      <p class="case-summary">A savings habit-building app concept for university students and early-career adults with irregular spending patterns.</p>
+      <h4>Key contributions & experience</h4>
+      <ul class="case-points"><li>Led product planning and design; defined the target audience, spending pain points and core service flow.</li><li>Designed concepts for spending reports, category-level budgets, overspending alerts and savings challenges.</li><li>Proposed reward points, social challenges and a community to sustain motivation; explored AI-assisted spending insights and alternatives.</li><li>Awarded 2nd place in the 2025 Adventure Design competition.</li></ul>
+      <div class="case-award">🏆 2nd Place · 2025 Adventure Design</div><div class="tags"><span>Product Planning</span><span>UI/UX</span><span>Figma</span><span>Savings Coaching</span></div>
+      <div class="case-links"><a href="https://www.notion.so/2035ad45d9be80bba125f758fb5cf4f1" target="_blank" rel="noopener noreferrer">Project notes ↗</a></div>
+    </article>
+          </div>
           <div class="project-grid">
-            <article class="project reveal">
-              <div class="project-top"><span class="project-type">AI · MENTAL WELLNESS</span></div>
-              <h3>SYM:心터</h3>
-              <p>An AI-powered mental care platform developed for UMC 9th Demo Day.</p>
-              <div class="tags"><span>Spring Boot</span><span>JPA</span><span>MySQL</span></div>
-            </article>
-
-            <article class="project reveal">
-              <div class="project-top"><span class="project-type">BACKEND · LOYALTY</span></div>
-              <h3>LOOPy</h3>
-              <p>A stamp-based customer loyalty management service for cafés.</p>
-              <div class="tags"><span>Node.js</span><span>Express</span><span>REST API</span></div>
-            </article>
-
-            <article class="project reveal award-project">
+<article class="project reveal award-project">
               <div class="project-top"><span class="project-type">PLANNING · DESIGN</span></div>
               <h3>Connect-Club</h3>
               <p>An integrated platform for university club activities.</p>
               <div class="award-badge">🏆 Grand Prize · 2024 ICT Startup Competition</div>
             </article>
-
-            <article class="project reveal award-project">
-              <div class="project-top"><span class="project-type">PLANNING · DESIGN</span></div>
-              <h3>MoneySenny</h3>
-              <p>A personalized savings coaching service for better financial habits.</p>
-              <div class="award-badge">🏆 2nd Place · 2025 Adventure Design</div>
-            </article>
-
-            <article class="project reveal">
-              <div class="project-top"><span class="project-type">FULL-STACK · AI</span></div>
-              <h3>LogTalk</h3>
-              <p>An Android-based AI counseling service combining development and product design.</p>
-              <div class="tags"><span>Android</span><span>Backend</span><span>Design</span></div>
-            </article>
-
-            <article class="project reveal">
+<article class="project reveal">
               <div class="project-top"><span class="project-type">EDUCATION · PYTHON</span></div>
               <h3>Pygame Workshop</h3>
               <p>A hands-on programming workshop where students built their first game.</p>
@@ -254,16 +253,19 @@
           <h2>A practical toolkit<br />for building and shipping.</h2>
         </div>
         <div class="skills reveal">
-          <div class="skill-row"><span>Backend</span><p>Node.js · Express · NestJS · Spring Boot · JPA · REST API</p></div>
-          <div class="skill-row"><span>Data & Cloud</span><p>PostgreSQL · MySQL · AWS EC2 · VPC · CloudFront · S3 · IAM · Docker</p></div>
-          <div class="skill-row"><span>Languages</span><p>Python · JavaScript · TypeScript · Kotlin · C</p></div>
-          <div class="skill-row"><span>AI & Data</span><p>Pandas · NumPy · PyTorch Fundamentals</p></div>
-          <div class="skill-row"><span>Embedded</span><p>STM32F411 · ARM Cortex-M · GPIO / RCC fundamentals · Course content production</p></div>
-          <div class="skill-row"><span>Product</span><p>Git · GitHub · Figma · Notion · GitHub Actions</p></div>
+<div class="skill-row"><span>Backend</span><p>Node.js · Express · NestJS · Spring Boot · JPA · QueryDSL · Prisma · REST API</p></div>
+<div class="skill-row"><span>Cloud & Infra</span><p>AWS (EC2 · VPC · CloudFront · S3 · IAM) · Ubuntu · Docker · GitHub Actions</p></div>
+<div class="skill-row"><span>Embedded</span><p>STM32F411 · ARM Cortex-M · GPIO / RCC</p></div>
+<div class="skill-row"><span>AI & Data</span><p>Gemini API · A.X · Whisper API · GPT-4o · PyTorch · Pandas · NumPy</p></div>
+<div class="skill-row"><span>Languages</span><p>C · Python · Java · TypeScript · JavaScript · Kotlin</p></div>
+<div class="skill-row"><span>Database</span><p>PostgreSQL · MySQL · Room</p></div>
+<div class="skill-row"><span>Frontend & Mobile</span><p>HTML/CSS · Android · Jetpack Compose · Hilt</p></div>
+<div class="skill-row"><span>Collaboration & Design</span><p>Git · GitHub · Figma · Notion</p></div>
         </div>
       </div>
     </section>
 
+    <section id="awards" class="section container"><div class="section-heading reveal"><h2>Awards</h2><div class="award-list"><p><strong>Grand Prize</strong> – 2024 ICT Startup Competition · Connect-Club</p><p><strong>2nd Place</strong> – 2025 Adventure Design · MoneySenny</p><p><strong>Encouragement Award</strong> – 2026 KAUPC Algorithm Programming Contest</p></div></div></section>
     <section class="section container" id="certifications"><div class="section-heading reveal"><h2>Certifications</h2><p>ADsP · SQLD · TOPCIT Level 3</p></div></section>
     <section id="contact" class="contact-section">
       <div class="container contact-inner reveal">
