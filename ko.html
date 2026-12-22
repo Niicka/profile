@@ -3,6 +3,287 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="이나경 (Niicka) — 소프트웨어학과 재학생, 임베디드·백엔드·클라우드" />
+  <meta property="og:title" content="이나경 (Niicka) — 포트폴리오" />
+  <meta property="og:description" content="한국항공대학교 소프트웨어학과 · 임베디드 · 백엔드 · 클라우드" />
+  <title>이나경 — 개발자 포트폴리오</title>
+  <link rel="stylesheet" href="styles.css?v=20261221-2" />
+  <style>
+    .hero-grid{grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr)}
+    .hero-copy{min-width:0}
+    .hero h1{font-size:clamp(3rem,5.3vw,5.5rem);overflow-wrap:anywhere;line-height:1.02}
+    @media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:clamp(3rem,9vw,5rem)}}
+  </style>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="logo" href="#top" aria-label="맨 위로 이동">NIICKA<span>✦</span></a>
+      <div class="nav-links">
+        <a href="#about">소개</a>
+        <a href="#leadership">리더십</a>
+        <a href="#work">프로젝트</a>
+        <a href="#contact">연락처</a>
+      </div>
+      <a class="language-switch" href="index.html" lang="en" hreflang="en">English ↗</a>
+      <button class="menu-btn" aria-label="메뉴 열기/닫기" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability"><i></i> 협업에 열려 있습니다</div>
+          <p class="kicker">소프트웨어 · 임베디드 · 백엔드 · 클라우드</p>
+          <h1>
+            <span class="gradient-text">기술</span>을 만들고,<br />함께 도전하는<br /><em>환경</em>을 만듭니다.
+          </h1>
+          <p class="intro">
+            안녕하세요. 한국항공대학교 소프트웨어학과 <strong>이나경 (Niicka)</strong>입니다. 소프트웨어가 구현되고 실행되는 환경에 관심이 있으며, 백엔드·클라우드 개발 경험을 바탕으로 임베디드 시스템까지 기술적 이해를 넓혀가고 있습니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">프로젝트 보기 <span>↓</span></a>
+            <a class="btn btn-ghost" href="https://github.com/Niicka" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-label="프로필 사진">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="portrait-card">
+            <img src="profile.jpg" alt="Na Gyeong Lee" />
+            <div class="portrait-caption">
+              <span>서울</span>
+              <strong>개발 · 리더십 · 학습</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-label reveal">소개</div>
+      <div class="about-layout">
+        <div class="section-title reveal">
+          <h2>호기심을 실행으로,<br />맡은 일은 <span>끝까지.</span></h2>
+        </div>
+        <div class="about-copy reveal">
+          <p class="lead">
+            궁금한 것은 직접 만들어 확인하고, 맡은 일은 결과가 나올 때까지 책임지는 편입니다.
+          </p>
+          <p>
+            든든이의 기획부터 인증 API와 AWS 배포까지 연결하며 문제를 해결하고, UMC 운영을 통해 다양한 역할의 구성원을 조율하는 법을 배웠습니다. 프로그래밍과 수학을 가르치며 복잡한 개념을 이해하기 쉽게 설명하는 과정도 즐깁니다.
+          </p>
+          <div class="about-facts">
+            <div><span>학력</span><strong>한국항공대학교<br /><small>소프트웨어학과 · 2024–현재</small></strong></div>
+            <div><span>관심 분야</span><strong>임베디드 · 백엔드 · 클라우드/인프라<br /><small>AI 서비스 연동 · 개발 교육</small></strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="leadership" class="section container">
+      <div class="section-label reveal">리더십</div>
+      <div class="section-heading reveal">
+        <h2>리더십은 함께<br />성장할 기회를 만드는 일입니다.</h2>
+        <p>모든 답을 아는 사람보다 구성원들이 기여하고 성장할 기회를 만드는 리더가 되고 싶습니다.</p>
+      </div>
+
+      <div class="experience-list">
+<article class="experience reveal"><div class="exp-year">2026–</div><div class="exp-main"><div class="exp-top"><h3>임베디드 시스템 강의 콘텐츠 제작</h3><span>STM32F411</span></div><p>교수님과 STM32F411 교육 키트 기반 <strong>8개 이상 챕터</strong>의 실습 강의 콘텐츠를 공동 기획·제작하고 있습니다. 기초 영상과 챕터 1 촬영을 완료했으며, 나머지 강의를 제작 중입니다.</p></div></article>
+        <article class="experience reveal">
+          <div class="exp-year">2026</div>
+          <div class="exp-main">
+            <div class="exp-top">
+              <h3>UMC 한국항공대 교내 회장 및 Neon 지부장 역임</h3>
+              <span><a href="https://university.neordinary.com/#hero" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;text-underline-offset:3px">University MakeUs Challenge ↗</a> · 10~11기</span>
+            </div>
+            <p>2개 기수 동안 기수별 교내 챌린저 약 <strong>20명과 운영진 4명</strong>의 운영을 조율했습니다. 10기 7개 파트 운영과 11기 PE(풀스택) 전환에 대응하고, 기수별 지부 프로젝트팀 약 <strong>12개</strong>를 지원했습니다. 약 <strong>110명 규모의 PM Day</strong> 운영 및 Sprint Review Day 기획·운영을 담당했습니다.</p>
+          </div>
+          
+        </article>
+
+        <article class="experience reveal">
+          <div class="exp-year">2026</div>
+          <div class="exp-main">
+            <div class="exp-top">
+              <h3>Node.js 파트장</h3>
+              <span>University MakeUs Challenge 10기</span>
+            </div>
+            <p>백엔드 스터디를 운영하고 질문과 학습을 공유할 수 있는 문화를 만들었습니다.</p>
+          </div>
+          
+        </article>
+
+        <article class="experience reveal">
+          <div class="exp-year">2026</div>
+          <div class="exp-main">
+            <div class="exp-top">
+              <h3>수업 조교</h3>
+              <span>객체지향프로그래밍 · Kotlin</span>
+            </div>
+            <p>2026년 1학기 수강생 약 <strong>30명</strong>의 Kotlin 프로그래밍 과제 및 객체지향 개념 학습을 지원했습니다.</p>
+          </div>
+          
+        </article>
+
+        <article class="experience reveal">
+          <div class="exp-year">2024–25</div>
+          <div class="exp-main">
+            <div class="exp-top">
+              <h3>프로그래밍 특강 강사</h3>
+              <span>Pygame 프로젝트 특강</span>
+            </div>
+            <p>2024년·2025년 각각 약 <strong>20명</strong>의 고교 1~2학년 학생을 대상으로 약 <strong>2개월</strong>씩 Python/Pygame 특강을 진행했습니다. 4차시 커리큘럼을 설계하고 게임 제작, 자유주제 개발 및 발표 피드백을 지원했습니다.</p>
+          </div>
+          
+        </article>
+      </div>
+      <details class="activity-details reveal"><summary>학기별 전체 활동 보기</summary><div class="timeline-grid"><div class="timeline-semester"><h4>2026-2</h4><ul><li>산학프로젝트 든든이 · PM, 디자인, 백엔드, AWS 인프라</li><li>UMC 11기 한국항공대 교내 회장 및 Neon 지부장</li><li>STM32F411 임베디드 교육 콘텐츠 제작</li><li>KAUPC 알고리즘 경진대회 · 장려상</li></ul></div><div class="timeline-semester"><h4>2026-1</h4><ul><li>HomeFit · 백엔드</li><li>UMC 10기 회장 및 지부장 / Node.js 파트장</li><li>Kotlin 객체지향프로그래밍 조교</li><li>코테하자 · 알고리즘 및 자료구조 스터디</li><li>한국항공대 과학생회 Log 집행부</li></ul></div><div class="timeline-semester"><h4>2025-2</h4><ul><li>LogTalk · 안드로이드, 백엔드, 디자인</li><li>심터 · UMC 9기 백엔드</li><li>UMC 9기 Spring Boot 수료</li><li>서정고등학교 Pygame 프로젝트 특강</li></ul></div><div class="timeline-semester"><h4>2025-1</h4><ul><li>머니새니 · Adventure Design 2등</li><li>LOOPy · UMC 8기 백엔드</li><li>KOALA 18기 Python 알고리즘 스터디</li><li>UMC 8기 Node.js 수료</li><li>한국항공대 과학생회 Node 집행부</li></ul></div><div class="timeline-semester"><h4>2024-2</h4><ul><li>우리랑 아기랑 · 멋쟁이사자처럼 해커톤, 디자인/프런트</li><li>과제 제출 LMS · 프런트/백엔드</li><li>서정고등학교 Pygame 프로젝트 특강</li><li>멋쟁이사자처럼 12기 수료</li></ul></div><div class="timeline-semester"><h4>2024-1</h4><ul><li>Connect-Club · ICT 창업경진대회 최우수상</li><li>멋쟁이사자처럼 아이디어톤 · PM</li><li>한국항공대 과학생회 OS 집행부</li></ul></div></div></details>
+    </section>
+
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-label reveal">대표 프로젝트</div>
+        <div class="section-heading reveal">
+          <h2>아이디어를 실제<br />서비스와 시스템으로.</h2>
+          <p>백엔드 개발, AI 서비스, 기획 및 디자인 프로젝트를 소개합니다.</p>
+        </div>
+
+        <div class="projects">
+          <div class="project-grid case-grid">
+<article class="project case-study reveal case-primary">
+      <div class="project-top"><span class="project-type">2026 · 산학프로젝트 · PM / 디자인 / 백엔드 / 인프라</span></div>
+      <h3>든든이</h3>
+      <p class="case-summary">스마트폰 화면·이미지·문자·전화번호의 위험 여부를 분석하는 안드로이드 AI 디지털 안전 서비스.</p>
+      <h4>주요 기여 및 경험</h4>
+      <ul class="case-points"><li><strong>6인 팀장</strong>으로 <strong>설문 약 140명·인터뷰 6명</strong> 기반 요구사항, 3단계 우선순위(P0/P1/P2), UI/UX, 스프린트 및 QA 조율.</li><li>이메일·비밀번호 회원가입/로그인, JWT Access Token, 회전형 Refresh Token·해시 저장 및 DB 인증 세션 구현.</li><li>Railway → AWS 이전: 프라이빗 EC2, Ubuntu, Docker Compose, CloudFront VPC Origin, S3/IAM, GitHub Actions 배포 구성.</li><li>Gemini OCR → A.X 텍스트 위험 분류와 C21·TruFor·F203 이미지 탐지 연동 조율 및 모델 서빙 지원. 모델 학습이 아닌 서비스 연동 중심.</li><li>시연 비용 절감을 위한 텍스트 CPU 추론 전환, 리소스 종료 자동화, 검사 기록 판정 불일치 해결. 인증 PR 테스트 <strong>96개 통과</strong>.</li></ul>
+      <div class="tags"><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span><span>AWS</span><span>Docker</span><span>GitHub Actions</span><span>Gemini API</span><span>A.X</span></div>
+      <div class="case-links"><a href="https://github.com/Dundeuni/Dundeuni-BE" target="_blank" rel="noopener noreferrer">백엔드 저장소 ↗</a><a href="https://github.com/Dundeuni/Dundeuni-BE/pull/39" target="_blank" rel="noopener noreferrer">인증 PR ↗</a><a href="https://github.com/Dundeuni/Dundeuni-BE/pull/51" target="_blank" rel="noopener noreferrer">배포 PR ↗</a><a href="https://www.notion.so/4235ad45d9be800a873afe5db3e4bbff" target="_blank" rel="noopener noreferrer">프로젝트 상세 ↗</a></div>
+    </article>
+<article class="project case-study reveal case-primary">
+      <div class="project-top"><span class="project-type">2026 · UMC 10기 · 백엔드</span></div>
+      <h3>HomeFit</h3>
+      <p class="case-summary">청년 임대주택 공고와 사용자의 금융 조건을 연결하여 입주 가능성과 재정 부담을 분석하는 서비스.</p>
+      <h4>주요 기여 및 경험</h4>
+      <ul class="case-points"><li>입주 가능성 분석 도메인 설계·구현: 소득·자산·현금·무주택 여부와 공고 조건 비교 및 점수·등급 산출.</li><li>보증금 부족 자금·월세 부담률 계산, 분석 요청·결과 상세·조건별 판정·재정 요약·이력 조회 <strong>API 5개 구현</strong>.</li><li>분석 당시 사용자 조건을 JSON 스냅샷으로 저장하고 사용자 소유권 검증으로 타인 기록 노출 방지.</li><li>월세 미수집과 0원을 구분하고 불명확한 조건은 NEED_CHECK, 필수 조건 불충족은 NOT_ELIGIBLE 우선 처리. Eligibility 테스트 <strong>16개 전체 통과</strong>.</li></ul>
+      <div class="tags"><span>NestJS</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span><span>Swagger</span><span>Jest</span><span>JWT</span></div>
+      <div class="case-links"><a href="https://github.com/umc-homefit/backend" target="_blank" rel="noopener noreferrer">백엔드 저장소 ↗</a><a href="https://www.notion.so/3c85ad45d9be808da4c4fdad22cf372c" target="_blank" rel="noopener noreferrer">프로젝트 상세 ↗</a></div>
+    </article>
+<article class="project case-study reveal">
+      <div class="project-top"><span class="project-type">2025.12–2026.01 · UMC 9기 · 백엔드 리드</span></div>
+      <h3>심터 (SYM:心)</h3>
+      <p class="case-summary">PHQ-9·GAD-7 기반 심리 검사, AI 분석 리포트, 맞춤형 상담 및 데일리 미션을 제공하는 멘탈 케어 플랫폼.</p>
+      <h4>주요 기여 및 경험</h4>
+      <ul class="case-points"><li><strong>4인 백엔드 팀</strong>의 BE Lead로 MY 심터 도메인 설계 및 사용자 맞춤형 설정·히스토리 관리 API 구현.</li><li>Spring Boot·Java·JPA 기반 사용자 관리 기능 개발, QueryDSL 리뷰 필터링 및 홈 조회 쿼리 개선 경험.</li><li>팀 기술 스택으로 Spring Security/JWT, Redis, Flyway, Spring AI 기반 OpenAI GPT-4o 연동 활용.</li><li>Swagger API 문서화와 백엔드 팀 협업.</li></ul>
+      <div class="tags"><span>Spring Boot</span><span>Java 17</span><span>JPA</span><span>QueryDSL</span><span>MySQL</span><span>Redis</span><span>Spring AI</span><span>Swagger</span></div>
+      <div class="case-links"><a href="https://github.com/Organization-Symteo/Symteo-BE" target="_blank" rel="noopener noreferrer">백엔드 저장소 ↗</a><a href="https://www.notion.so/3115ad45d9be8050bfefe91c53d0e40d" target="_blank" rel="noopener noreferrer">프로젝트 상세 ↗</a></div>
+    </article>
+<article class="project case-study reveal">
+      <div class="project-top"><span class="project-type">2025 · 안드로이드 / 백엔드 / 디자인 · AI</span></div>
+      <h3>LogTalk</h3>
+      <p class="case-summary">친구와 대화하듯 AI 상담을 진행하고 과거 상담을 돌아볼 수 있는 안드로이드 감정 기록 서비스.</p>
+      <h4>주요 기여 및 경험</h4>
+      <ul class="case-points"><li>서비스 UI/UX 및 Kotlin·Jetpack Compose·Hilt·Room 기반 안드로이드 개발 참여.</li><li>Whisper API 기반 STT 및 GPT-4o 대화 연동으로 음성·텍스트 상담 흐름 구현.</li><li>상담 기록 로컬 저장, 세션 요약·키워드 검색 및 임베딩 기반 유사 상담 검색(RAG) 구조 설계.</li><li>AI 페르소나 설정, 기록 삭제, 최근 상태 요약 등의 기능 기획 및 반응형 UI 갱신.</li></ul>
+      <div class="tags"><span>Kotlin</span><span>Android</span><span>Jetpack Compose</span><span>Hilt</span><span>Room</span><span>Whisper</span><span>GPT-4o</span><span>RAG</span></div>
+      <div class="case-links"><a href="https://github.com/hotchillbread/logtalk" target="_blank" rel="noopener noreferrer">저장소 ↗</a><a href="https://www.youtube.com/shorts/9zx5Ly7Zwq0" target="_blank" rel="noopener noreferrer">시연 영상 ↗</a><a href="https://www.notion.so/2a15ad45d9be800cbd13c2605f873c97" target="_blank" rel="noopener noreferrer">프로젝트 상세 ↗</a></div>
+    </article>
+<article class="project case-study reveal">
+      <div class="project-top"><span class="project-type">2025 · UMC 8기 · 백엔드</span></div>
+      <h3>LOOPy</h3>
+      <p class="case-summary">종이 스탬프의 불편을 해결하고 카페 사장님의 단골 관리와 홍보를 돕는 디지털 스탬프 서비스.</p>
+      <h4>주요 기여 및 경험</h4>
+      <ul class="case-points"><li>팀 전체 <strong>약 84개 API</strong>를 분담 개발하고, 개인 담당 범위는 리뷰·쿠폰·알림 <strong>3개 도메인</strong>.</li><li>리뷰 작성 시 AWS S3 이미지 업로드 및 URL 저장 처리.</li><li>쿠폰의 조건부 발급·종료·조회·사용 처리 및 상태 관리 API 구현.</li><li>알림 상세 조회 시 읽음 처리와 알림 유형별 응답 분기, Express/Prisma 기반 백엔드 협업.</li></ul>
+      <div class="tags"><span>Node.js</span><span>Express</span><span>JavaScript</span><span>Prisma</span><span>MySQL</span><span>AWS S3</span><span>Swagger</span></div>
+      <div class="case-links"><a href="https://github.com/Organization-LOOPy/LOOPy-BE" target="_blank" rel="noopener noreferrer">백엔드 저장소 ↗</a><a href="https://www.notion.so/25c5ad45d9be80b89ed4f432b2781a7e" target="_blank" rel="noopener noreferrer">프로젝트 상세 ↗</a></div>
+    </article>
+<article class="project case-study reveal">
+      <div class="project-top"><span class="project-type">2025 · Adventure Design · PM / 디자인</span></div>
+      <h3>머니새니 (MoneySenny)</h3>
+      <p class="case-summary">불규칙한 지출과 충동소비를 줄이고 절약 실천 습관을 형성하도록 돕는 대학생·사회초년생 대상 앱.</p>
+      <h4>주요 기여 및 경험</h4>
+      <ul class="case-points"><li>PM·디자인 담당으로 타깃 사용자와 소비 문제를 정의하고 핵심 서비스 흐름을 기획.</li><li>소비 리포트, 카테고리 예산·초과 알림, 절약 챌린지 기능 설계.</li><li>리워드·공동 챌린지·커뮤니티를 통한 동기 유지와 AI 기반 소비 분석 및 대안 제안 기능 기획.</li><li>2025 Adventure Design 2등 수상.</li></ul>
+      <div class="case-award">🏆 2025 Adventure Design 2등</div><div class="tags"><span>Product Planning</span><span>UI/UX</span><span>Figma</span><span>Savings Coaching</span></div>
+      <div class="case-links"><a href="https://www.notion.so/2035ad45d9be80bba125f758fb5cf4f1" target="_blank" rel="noopener noreferrer">프로젝트 상세 ↗</a></div>
+    </article>
+          </div>
+          <div class="project-grid">
+<article class="project reveal award-project">
+              <div class="project-top"><span class="project-type">기획 · 디자인</span></div>
+              <h3>Connect-Club</h3>
+              <p>대학생 동아리 활동 통합 플랫폼입니다.</p>
+              <div class="award-badge">🏆 최우수상 · 2024 ICT 창업경진대회</div>
+            </article>
+<article class="project reveal">
+              <div class="project-top"><span class="project-type">교육 · Python</span></div>
+              <h3>Pygame 특강</h3>
+              <p>학생들이 첫 게임을 직접 구현하는 실습형 프로그래밍 특강입니다.</p>
+              <div class="tags"><span>Python</span><span>Pygame</span><span>Teaching</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-label reveal">기술 스택</div>
+      <div class="skills-layout">
+        <div class="section-title reveal">
+          <h2>개발부터 배포까지<br />사용한 기술들.</h2>
+        </div>
+        <div class="skills reveal">
+<div class="skill-row"><span>백엔드</span><p>Node.js · Express · NestJS · Spring Boot · JPA · QueryDSL · Prisma · REST API</p></div>
+<div class="skill-row"><span>클라우드 · 인프라</span><p>AWS (EC2 · VPC · CloudFront · S3 · IAM) · Ubuntu · Docker · GitHub Actions</p></div>
+<div class="skill-row"><span>임베디드</span><p>STM32F411 · ARM Cortex-M · GPIO / RCC</p></div>
+<div class="skill-row"><span>AI · 데이터</span><p>Gemini API · A.X · Whisper API · GPT-4o · PyTorch · Pandas · NumPy</p></div>
+<div class="skill-row"><span>언어</span><p>C · Python · Java · TypeScript · JavaScript · Kotlin</p></div>
+<div class="skill-row"><span>데이터베이스</span><p>PostgreSQL · MySQL · Room</p></div>
+<div class="skill-row"><span>프런트 · 모바일</span><p>HTML/CSS · Android · Jetpack Compose · Hilt</p></div>
+<div class="skill-row"><span>협업 · 디자인</span><p>Git · GitHub · Figma · Notion</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="awards" class="section container"><div class="section-heading reveal"><h2>수상 이력</h2><div class="award-list"><p><strong>최우수상</strong> – 2024 ICT 창업경진대회 · Connect-Club</p><p><strong>2등</strong> – 2025 Adventure Design · 머니새니</p><p><strong>장려상</strong> – 2026 KAUPC 알고리즘 경진대회</p></div></div></section>
+    <section class="section container" id="certifications"><div class="section-heading reveal"><h2>자격증</h2><p>ADsP · SQLD · TOPCIT Level 3</p></div></section>
+    <section id="contact" class="contact-section">
+      <div class="container contact-inner reveal">
+        <p class="kicker">함께 의미 있는 서비스를 만들어요</p>
+        <h2>더 많은 사람이 만들 수 있을 때,<br />기술은 더 큰 힘을 발휘합니다.</h2>
+        <p>백엔드, 임베디드, 클라우드, 개발 교육 및 협업에 열려 있습니다.</p>
+        <div class="contact-actions">
+          <a class="btn btn-light" href="mailto:lnk1101603@kau.kr">이메일 ↗</a>
+          <a class="btn btn-outline-light" href="https://github.com/Niicka" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a class="btn btn-outline-light" href="https://www.linkedin.com/in/na-gyeong-lee-164981457/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a class="btn btn-outline-light" href="https://niicka.tistory.com/" target="_blank" rel="noreferrer">블로그 ↗</a>
+          <a class="btn btn-outline-light" href="https://www.notion.so/2035ad45d9be800885b4d330264995df" target="_blank" rel="noreferrer">Notion ↗</a>
+          <a class="btn btn-outline-light" href="https://www.instagram.com/gray.2z/" target="_blank" rel="noreferrer">Instagram ↗</a>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div>CREATE ✦ LEARN ✦ LEAD ✦ BUILD ✦ CREATE ✦ LEARN ✦ LEAD ✦ BUILD ✦</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© <span id="year"></span> Na Gyeong Lee</span>
+    <span>호기심으로 설계하고 개발했습니다.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="이나경 (Niicka) — 소프트웨어학과 재학생, 백엔드·클라우드·임베디드" />
   <meta property="og:title" content="이나경 (Niicka) — 포트폴리오" />
   <meta property="og:description" content="한국항공대학교 소프트웨어학과 · 백엔드 · 클라우드 · 임베디드" />
